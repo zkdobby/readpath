@@ -1,0 +1,4 @@
+/* SPDX-License-Identifier: LicenseRef-zkasuran-SAND-1.0 */
+.rp-error { border-inline-start: var(--s-1) solid var(--bad); }
+.rp-error h2 { font-size: var(--t-20); color: var(--bad); }
+.rp-error .rp-button { margin-block-start: var(--s-4); }

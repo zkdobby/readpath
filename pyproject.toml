@@ -1,0 +1,41 @@
+# SPDX-License-Identifier: LicenseRef-zkasuran-SAND-1.0
+[project]
+name = "readpath"
+version = "0.1.0"
+description = "A Bittensor subnet whose miners make PDFs that screen readers read right"
+requires-python = ">=3.11,<3.15"
+license = { file = "LICENSE" }
+dependencies = [
+  "bittensor==11.3.18",
+  "reportlab==5.2.0",
+  "pikepdf==10.20.0",
+  "pypdfium2==5.16.1",
+  "numpy==2.6.0",
+  "pillow==13.0.0",
+  "fastapi==0.170.3",
+  "uvicorn==0.58.0",
+  "httpx==0.29.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest==9.2.0", "hypothesis==6.179.0", "ruff==0.14.10"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 130
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP"]
+ignore = ["E731"]
+
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["readpath*", "neurons*", "gateway*"]

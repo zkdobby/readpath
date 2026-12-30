@@ -1,0 +1,10 @@
+/* SPDX-License-Identifier: LicenseRef-zkasuran-SAND-1.0 */
+.rp-skeleton { display: grid; gap: var(--s-3); }
+.rp-skeleton [aria-hidden] {
+  block-size: var(--s-4);
+  border-radius: var(--r-sm);
+  background: var(--edge);
+  animation: rp-pulse 1.2s ease-in-out infinite alternate;
+}
+.rp-skeleton [aria-hidden]:last-child:not(:only-child) { width: 65%; }
+@keyframes rp-pulse { to { opacity: 0.45; } }

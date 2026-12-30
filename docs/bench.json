@@ -1,0 +1,79 @@
+{
+ "tasks": 200,
+ "seed": 20261229,
+ "seconds": 18.8,
+ "results": {
+  "baseline (content order)": {
+   "mean": 0.678,
+   "median": 0.6825,
+   "min": 0.4513,
+   "max": 0.858,
+   "passes_machine_checks": 200,
+   "parts": {
+    "order": 0.798,
+    "roles": 0.6833,
+    "grouping": 0.7886,
+    "tables": 0.2286,
+    "artifacts": 0.0,
+    "syntax": 1.0,
+    "pairs": 0.7988,
+    "adjacency": 0.7971,
+    "alt": 0.0
+   }
+  },
+  "reference layout miner": {
+   "mean": 0.7671,
+   "median": 0.7676,
+   "min": 0.5395,
+   "max": 0.9412,
+   "passes_machine_checks": 200,
+   "parts": {
+    "order": 0.9196,
+    "roles": 0.7693,
+    "grouping": 0.9611,
+    "tables": 0.2286,
+    "artifacts": 0.0,
+    "syntax": 1.0,
+    "pairs": 0.9183,
+    "adjacency": 0.921,
+    "alt": 0.0
+   }
+  },
+  "reference plus miner": {
+   "mean": 0.9737,
+   "median": 0.9767,
+   "min": 0.8395,
+   "max": 1.0,
+   "passes_machine_checks": 200,
+   "parts": {
+    "order": 0.9505,
+    "roles": 0.9846,
+    "grouping": 0.9669,
+    "tables": 1.0,
+    "artifacts": 0.9975,
+    "syntax": 1.0,
+    "pairs": 0.939,
+    "adjacency": 0.962,
+    "alt": 1.0
+   }
+  },
+  "oracle (answer key)": {
+   "mean": 1.0,
+   "median": 1.0,
+   "min": 1.0,
+   "max": 1.0,
+   "passes_machine_checks": 200,
+   "parts": {
+    "order": 1.0,
+    "roles": 1.0,
+    "grouping": 1.0,
+    "tables": 1.0,
+    "artifacts": 1.0,
+    "syntax": 1.0,
+    "pairs": 1.0,
+    "adjacency": 1.0,
+    "alt": 1.0
+   }
+  }
+ }
+}

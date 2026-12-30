@@ -1,0 +1,67 @@
+/* SPDX-License-Identifier: LicenseRef-zkasuran-SAND-1.0 */
+.rp-menu { display: flex; align-items: center; gap: var(--s-1); }
+.rp-menu-group { position: relative; }
+.rp-menu-trigger {
+  display: flex;
+  align-items: center;
+  gap: var(--s-1);
+  min-height: 44px;
+  background: transparent;
+  border: 0;
+  border-radius: var(--r-sm);
+  padding: var(--s-2) var(--s-3);
+  font-size: var(--t-14);
+  font-weight: 600;
+}
+.rp-menu-trigger:is(:hover, [aria-expanded="true"]) { background: var(--tint); color: var(--acc); }
+.rp-menu-trigger svg { color: var(--muted); }
+.rp-menu-trigger[aria-expanded="true"] svg { transform: rotate(180deg); color: var(--acc); }
+.rp-menu-panel {
+  position: absolute;
+  inset-block-start: 100%;
+  inset-inline-start: 0;
+  z-index: 1;
+  inline-size: 22rem;
+  max-height: calc(100dvh - var(--header-h) - var(--s-4));
+  overflow: auto;
+  padding: var(--s-2);
+  border-radius: var(--r-lg);
+  border: 1px solid var(--edge);
+  box-shadow: var(--shadow);
+  background: var(--panel);
+}
+.rp-menu-group:nth-last-child(-n+2) .rp-menu-panel { inset-inline: auto 0; }
+.rp-menu-panel[inert] { pointer-events: none; z-index: 0; }
+.rp-menu-panel a {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  column-gap: var(--s-2);
+  border-radius: var(--r-md);
+  padding: var(--s-3);
+  text-decoration: none;
+  color: var(--ink);
+  font-weight: 650;
+}
+.rp-menu-panel small { grid-column: 1; font-weight: 400; color: var(--muted); }
+.rp-menu-panel svg { grid-area: 1 / 2 / 3; color: var(--acc); }
+.rp-menu-panel a:is(:hover, :focus-visible) { color: var(--acc); background: var(--tint); }
+.rp-drawer .rp-menu { display: block; }
+.rp-drawer .rp-menu-group { border-top: 1px solid var(--edge); padding-block: var(--s-2); }
+.rp-drawer .rp-menu-trigger { justify-content: space-between; inline-size: 100%; font-size: var(--t-20); }
+.rp-drawer .rp-menu-panel {
+  position: static;
+  inline-size: auto;
+  border: none;
+  box-shadow: none;
+  background: none;
+  max-height: none;
+  overflow: visible;
+  padding-inline: 0;
+}
+.rp-drawer .rp-menu-panel[inert] { position: absolute; inset: 0; }
+@media (prefers-reduced-motion: no-preference) {
+  .rp-menu svg, .rp-menu-trigger { transition: transform var(--quick) var(--ease); }
+  .rp-menu-panel a:is(:hover, :focus-visible) svg { transform: translateX(var(--s-1)); }
+  .rp-menu-trigger:active, .rp-menu-panel a:active svg { transform: scale(0.96); }
+}

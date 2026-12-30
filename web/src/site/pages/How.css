@@ -1,0 +1,60 @@
+/* SPDX-License-Identifier: LicenseRef-zkasuran-SAND-1.0 */
+.how-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr);
+  gap: var(--s-8);
+  align-items: start;
+}
+.how-grid p { color: var(--muted); }
+.how-grid .rp-button { margin-block-start: var(--s-5); }
+.how-intro .how-grid { align-items: center; }
+.how-intro h1 { margin-block-start: var(--s-4); }
+.how-intro p, .how-summary p { font-size: var(--t-20); }
+.how-intro, .how-network { background: var(--panel-2); }
+.how-example {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--s-4);
+  text-align: center;
+}
+.how-example svg {
+  display: block;
+  width: 100%;
+  margin-block-end: var(--s-3);
+  font-size: var(--t-14);
+  font-weight: 700;
+}
+.how-example figcaption { color: var(--muted); }
+.how-example strong { display: block; color: var(--ink); }
+.how-example figure:last-child strong { color: var(--acc); }
+.how-steps { list-style: none; margin: 0; padding: 0; }
+.how-step {
+  position: relative;
+  display: grid;
+  grid-template-columns: var(--s-7) 1fr;
+  gap: var(--s-4);
+}
+.how-steps li:not(:last-child) .how-step { padding-block-end: var(--s-6); }
+.how-steps li:not(:last-child) .how-step::before {
+  content: "";
+  position: absolute;
+  inset: var(--s-7) auto 0 calc(var(--s-5) - 1.5px);
+  width: 3px;
+  background: var(--path);
+}
+.how-step > span {
+  display: grid;
+  place-items: center;
+  height: var(--s-7);
+  background: var(--acc);
+  color: var(--acc-ink);
+  border-radius: 50%;
+  font-size: var(--t-20);
+  font-weight: 700;
+}
+.how-step h3 { font-size: var(--t-20); padding-block-start: var(--s-3); }
+.how-step p { margin-block-start: var(--s-2); }
+@media (max-width: 54rem) {
+  .how-grid { grid-template-columns: minmax(0, 1fr); gap: var(--s-6); }
+  .how-example { max-width: 36rem; font-size: var(--t-14); }
+}

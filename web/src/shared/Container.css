@@ -1,0 +1,6 @@
+/* SPDX-License-Identifier: LicenseRef-zkasuran-SAND-1.0 */
+.rp-container {
+  inline-size: min(var(--content-w), 100% - 2 * var(--gutter));
+  margin-inline: auto;
+  min-inline-size: 0;
+}

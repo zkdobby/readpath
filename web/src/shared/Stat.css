@@ -1,0 +1,13 @@
+/* SPDX-License-Identifier: LicenseRef-zkasuran-SAND-1.0 */
+.rp-stat { display: grid; gap: var(--s-2); color: var(--muted); }
+/* Reserve the final width so a suffix never shifts during the count. */
+.rp-count { display: inline-grid; }
+.rp-count::before { content: attr(data-final); visibility: hidden; }
+.rp-count::before, .rp-count > span { grid-area: 1 / 1; text-align: end; }
+.rp-stat strong {
+  color: var(--acc);
+  font-size: var(--title);
+  letter-spacing: -0.035em;
+  line-height: 1.1;
+  font-variant-numeric: tabular-nums;
+}

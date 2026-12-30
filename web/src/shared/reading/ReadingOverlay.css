@@ -1,0 +1,9 @@
+/* SPDX-License-Identifier: LicenseRef-zkasuran-SAND-1.0 */
+.rp-reading-overlay { position: relative; isolation: isolate; }
+.rp-reading-overlay :is(img, svg) {
+  display: block; position: absolute; inset: 0; inline-size: 100%; block-size: 100%;
+}
+.rp-reading-overlay svg { pointer-events: none; }
+/* The PDF stays on white paper in both themes. Outline the gold path against the page. */
+.rp-reading-overlay .rp-path { stroke-width: 2; filter: drop-shadow(0 0 0.8px var(--ink)); }
+[data-theme="dark"] .rp-reading-overlay .rp-path { filter: drop-shadow(0 0 0.8px var(--acc-ink)); }

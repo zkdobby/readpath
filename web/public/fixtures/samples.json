@@ -1,0 +1,40 @@
+{
+ "samples": [
+  {
+   "id": "budget-red-mesa",
+   "title": "Red Mesa Township budget summary 2027",
+   "kind": "budget",
+   "pages": 1,
+   "columns": 2
+  },
+  {
+   "id": "minutes-north-haven",
+   "title": "North Haven Water District meeting minutes, June 2026",
+   "kind": "minutes",
+   "pages": 1,
+   "columns": 3
+  },
+  {
+   "id": "notice-north-haven",
+   "title": "Public notice: roads changes in North Haven",
+   "kind": "notice",
+   "pages": 1,
+   "columns": 2
+  },
+  {
+   "id": "transit-clearwater",
+   "title": "Clearwater service changes for Blue Line, 2027",
+   "kind": "transit",
+   "pages": 1,
+   "columns": 3
+  },
+  {
+   "id": "course-elm-creek",
+   "title": "Elm Creek Computer Science course guide 2027",
+   "kind": "course",
+   "pages": 1,
+   "columns": 3
+  }
+ ],
+ "recorded_at": "2026-12-29T16:34:23Z"
+}

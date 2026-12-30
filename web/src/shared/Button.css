@@ -1,0 +1,25 @@
+/* SPDX-License-Identifier: LicenseRef-zkasuran-SAND-1.0 */
+.rp-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--s-2);
+  min-block-size: 44px;
+  padding: var(--s-2) var(--s-4);
+  font-weight: 650;
+  line-height: 1.25;
+  text-decoration: none;
+  border: 1px solid transparent;
+  border-radius: var(--r-md);
+  transition: transform var(--quick) var(--ease);
+}
+.rp-button-primary { color: var(--acc-ink); background: var(--acc); }
+.rp-button-secondary { color: var(--acc); background: var(--panel); border-color: currentColor; }
+.rp-button-ghost { color: var(--ink); background: transparent; }
+.rp-button:disabled { cursor: not-allowed; color: var(--muted); background: var(--panel-2); }
+.rp-button-primary:not(:disabled):hover { box-shadow: var(--shadow); }
+:is(.rp-button-secondary, .rp-button-ghost):not(:disabled):hover { background: var(--tint); }
+@media (prefers-reduced-motion: no-preference) {
+  .rp-button:not(:disabled):hover { transform: translateY(-2px); }
+  .rp-button:not(:disabled):active { transform: scale(0.97); }
+}

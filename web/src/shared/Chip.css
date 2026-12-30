@@ -1,0 +1,15 @@
+/* SPDX-License-Identifier: LicenseRef-zkasuran-SAND-1.0 */
+.rp-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--s-1);
+  padding: var(--s-1) var(--s-3);
+  border-radius: 100vw;
+  background: var(--panel-2);
+  color: var(--ink);
+  font-size: var(--t-14);
+  font-weight: 600;
+}
+.rp-chip-accent { background: var(--tint); color: var(--acc); }
+.rp-chip-good { background: var(--panel); color: var(--good); }
+.rp-chip-bad { background: var(--panel); color: var(--bad); }

@@ -1,0 +1,38 @@
+/* SPDX-License-Identifier: LicenseRef-zkasuran-SAND-1.0 */
+.rp-footer {
+  border-top: 1px solid var(--edge);
+  background: var(--panel-2);
+  padding-block: var(--s-7) var(--s-5);
+  font-size: var(--t-14);
+}
+.rp-footer-grid { display: grid; grid-template-columns: 1fr 4fr; gap: var(--s-6); }
+.rp-signature { width: fit-content; }
+.rp-signature svg { width: 9.25rem; margin-top: var(--s-2); }
+.rp-footer nav { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--s-5); }
+.rp-footer nav h2 { font-size: var(--t-16); letter-spacing: -0.01em; margin-block: var(--s-3); }
+.rp-footer nav a {
+  display: block;
+  inline-size: fit-content;
+  color: var(--muted);
+  text-decoration: none;
+  padding-block: var(--s-2);
+}
+.rp-footer nav a:is(:hover, :focus-visible) { color: var(--acc); text-decoration: underline; }
+.rp-credits {
+  margin-top: var(--s-6);
+  padding-top: var(--s-5);
+  border-top: 1px solid var(--edge);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: var(--s-3);
+  color: var(--muted);
+}
+.rp-credits code { font-size: var(--t-12); }
+@media (max-width: 52rem) {
+  .rp-footer-grid { grid-template-columns: minmax(0, 1fr); gap: var(--s-4); }
+}
+@media (max-width: 38rem) {
+  .rp-footer nav { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--s-4); }
+  .rp-footer { padding-top: var(--s-6); }
+}

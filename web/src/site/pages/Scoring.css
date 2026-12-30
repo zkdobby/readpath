@@ -1,0 +1,34 @@
+/* SPDX-License-Identifier: LicenseRef-zkasuran-SAND-1.0 */
+.net-stack {
+  display: flex;
+  height: var(--s-6);
+  margin-block: var(--s-4);
+  border-radius: var(--r-sm);
+  overflow: hidden;
+}
+.net-stack > span { transform-origin: left; }
+.net-stack > span + span { border-inline-start: 2px solid var(--panel); }
+.net-legend {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 11rem), 1fr));
+  gap: 0 var(--s-5);
+  list-style: none;
+  margin: 0 0 var(--s-4);
+  padding: 0;
+}
+.net-legend a { display: flex; align-items: center; gap: var(--s-2); min-height: 44px; }
+.net-legend a:hover { background: var(--tint); }
+.net-legend a:active { opacity: 0.85; }
+.net-legend a span { width: var(--s-3); height: var(--s-3); border-radius: var(--s-1); }
+.net-legend a strong { margin-inline-start: auto; font-variant-numeric: tabular-nums; }
+.net-legend + p { color: var(--muted); font-size: var(--t-14); }
+.net-parts svg { display: block; width: 4rem; margin-block-end: var(--s-4); }
+.net-parts h3 { display: flex; justify-content: space-between; gap: var(--s-2); flex-wrap: wrap; }
+.net-parts h3 span { color: var(--acc); }
+@media (min-width: 40rem) {
+  .net-grid.net-parts { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .net-parts > :first-child { grid-column: span 2; }
+}
+@media (min-width: 66rem) {
+  .net-grid.net-parts { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}

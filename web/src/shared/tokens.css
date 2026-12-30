@@ -1,0 +1,39 @@
+/* SPDX-License-Identifier: LicenseRef-zkasuran-SAND-1.0 */
+/* Design tokens. Every colour is a token swapped by data-theme; components never hardcode a colour. */
+:root {
+  --font: "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --mono: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+  --r-sm: 8px;
+  --r-md: 12px;
+  --r-lg: 20px;
+  --s-1: 4px; --s-2: 8px; --s-3: 12px; --s-4: 16px; --s-5: 24px; --s-6: 32px; --s-7: 48px; --s-8: 64px;
+  --t-12: 0.75rem; --t-14: 0.875rem; --t-16: 1rem; --t-20: 1.25rem; --t-28: 1.75rem; --t-40: 2.5rem; --t-56: 3.5rem;
+  --header-h: 64px;
+  --content-w: 75rem;
+  --gutter: clamp(var(--s-4), 4vw, var(--s-7));
+  --section-pad: clamp(40px, 4vw, 56px);
+  --display: clamp(2.25rem, 1.75rem + 2.6vw, var(--t-56));
+  --title: clamp(var(--t-28), 1.4rem + 1.5vw, var(--t-40));
+  --tint: color-mix(in srgb, var(--acc) 9%, var(--panel));
+  --ring: var(--acc);
+  --quick: 160ms;
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+}
+:root[data-theme="light"] {
+  --bg: #fbfaf7; --ink: #10151c; --muted: #56606d; --panel: #ffffff; --panel-2: #f2f0ea; --edge: #e3e0d8;
+  --acc: #0f6b5c; --acc-ink: #ffffff; --path: #b47b00; --bad: #b42318; --good: #107755;
+  --shadow: 0 1px 2px rgba(16, 21, 28, 0.06), 0 8px 24px rgba(16, 21, 28, 0.08);
+}
+:root[data-theme="dark"] {
+  --bg: #0c1014; --ink: #e8edf2; --muted: #95a1ae; --panel: #141a20; --panel-2: #1b222a; --edge: #26303a;
+  --acc: #3cc4a8; --acc-ink: #06221c; --path: #ffd166; --bad: #ff7a6b; --good: #4ad6a0;
+  --shadow: 0 1px 2px rgba(0, 0, 0, 0.4), 0 10px 30px rgba(0, 0, 0, 0.35);
+}
+html { scroll-padding-top: calc(var(--header-h) + 16px); background: var(--bg); color: var(--ink); }
+body { margin: 0; font-family: var(--font); font-size: var(--t-16); line-height: 1.55; background: var(--bg); color: var(--ink); }
+*, *::before, *::after { box-sizing: border-box; }
+a { color: var(--acc); }
+:focus-visible { outline: 3px solid var(--path); outline-offset: 2px; border-radius: 4px; }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
+}

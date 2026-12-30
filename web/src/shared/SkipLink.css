@@ -1,0 +1,13 @@
+/* SPDX-License-Identifier: LicenseRef-zkasuran-SAND-1.0 */
+.rp-skip {
+  position: fixed;
+  inset: var(--s-2) auto auto var(--s-3);
+  z-index: 60;
+  padding: var(--s-3) var(--s-4);
+  background: var(--panel);
+  color: var(--acc);
+  border-radius: var(--r-sm);
+  box-shadow: var(--shadow);
+  font-weight: 650;
+}
+.rp-skip:not(:focus) { transform: translateY(-150%); }

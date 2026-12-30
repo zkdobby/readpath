@@ -1,0 +1,3 @@
+/* SPDX-License-Identifier: LicenseRef-zkasuran-SAND-1.0 */
+.rp-reveal { min-inline-size: 0; }
+.rp-reveal:focus-within { opacity: 1 !important; transform: none !important; }

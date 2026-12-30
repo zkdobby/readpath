@@ -1,0 +1,36 @@
+/* SPDX-License-Identifier: LicenseRef-zkasuran-SAND-1.0 */
+.sn-result { display: grid; gap: var(--s-6); grid-template-columns: minmax(0, 1fr); }
+.sn-task-info { padding: var(--s-5); }
+.sn-task-info .sn-summary { margin: var(--s-2) 0 0; gap: var(--s-1); }
+.sn-pages { display: flex; align-items: center; gap: var(--s-3); flex-wrap: wrap; }
+.sn-comparison, .sn-parts {
+  display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--s-5);
+}
+.sn-result section > :is(.sn-comparison, .rp-card) { margin-block-start: var(--s-5); }
+.sn-comparison h3 { font-size: var(--t-20); }
+.sn-transcript { padding: var(--s-4); }
+.sn-transcript small { color: var(--muted); }
+.sn-transcript .rp-reading-overlay { max-inline-size: 46svh; margin: var(--s-4) auto; box-shadow: var(--shadow); }
+.sn-transcript ol {
+  margin: 0; padding: var(--s-2) var(--s-2) var(--s-2) var(--s-7); max-block-size: 16rem;
+  overflow: auto; border-radius: var(--r-md); background: var(--panel-2); scroll-padding-block: var(--s-2);
+}
+.sn-transcript li::marker { color: var(--muted); font-size: var(--t-14); }
+.sn-transcript button {
+  display: block; width: 100%; padding: var(--s-2); min-height: 44px; margin-block: var(--s-1); text-align: left;
+  border: 0; border-radius: var(--r-sm); background: transparent; overflow-wrap: anywhere;
+}
+.sn-transcript button:hover { background: var(--panel); }
+.sn-transcript button[aria-current="true"] { background: var(--tint); box-shadow: inset 4px 0 var(--path); }
+@media (prefers-reduced-motion: no-preference) {
+  .sn-transcript button { transition: transform var(--quick) var(--ease); }
+  .sn-transcript button:hover { transform: translateX(2px); }
+  .sn-transcript button:active { transform: scale(0.99); }
+}
+.sn-parts { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.sn-parts dt { float: left; color: var(--muted); margin-inline-end: var(--s-2); }
+.sn-parts dd { text-align: end; font-weight: 650; }
+.sn-parts .sn-track { clear: both; margin-top: var(--s-2); }
+@media (max-width: 48rem) {
+  .sn-comparison, .sn-parts { grid-template-columns: minmax(0, 1fr); }
+}

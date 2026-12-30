@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.hypothesis/
+state/
+node_modules/
+web/dist/
+web/test-results/
+web/playwright-report/
+*.log
+.env
+.env.*
+secret.bin

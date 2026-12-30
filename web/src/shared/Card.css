@@ -1,0 +1,9 @@
+/* SPDX-License-Identifier: LicenseRef-zkasuran-SAND-1.0 */
+.rp-card {
+  min-inline-size: 0;
+  padding: clamp(var(--s-4), 3vw, var(--s-6));
+  background: var(--panel);
+  border: 1px solid var(--edge);
+  border-radius: var(--r-lg);
+  box-shadow: var(--shadow);
+}

@@ -1,0 +1,4 @@
+/* SPDX-License-Identifier: LicenseRef-zkasuran-SAND-1.0 */
+.rp-empty { text-align: center; border-style: dashed; box-shadow: none; }
+.rp-empty h2 { font-size: var(--t-20); }
+.rp-empty p { color: var(--muted); }

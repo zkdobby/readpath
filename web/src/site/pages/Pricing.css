@@ -1,0 +1,68 @@
+/* SPDX-License-Identifier: LicenseRef-zkasuran-SAND-1.0 */
+.pricing-plans, .pricing-faq { background: var(--panel-2); }
+.pricing-label { display: flex; align-items: center; gap: var(--s-4); }
+.pricing-label svg { width: 6rem; }
+.pricing-plans h1 { margin-block-start: var(--s-4); }
+.pricing-plans h1 + p { color: var(--muted); font-size: var(--t-20); }
+.pricing-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--s-5);
+  margin-block-start: var(--s-6);
+}
+.pricing-plan {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  gap: var(--s-4);
+}
+.pricing-grid > :first-child .pricing-plan { border-color: var(--acc); }
+.pricing-plan h2, .pricing-compare h2 { font-size: var(--t-28); }
+.pricing-plan p { margin: 0; color: var(--muted); }
+.pricing-rate strong { font-size: var(--t-20); color: var(--acc); }
+.pricing-plan .rp-button { margin-block-start: auto; }
+.pricing-compare {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--s-5);
+  margin-block-start: var(--s-6);
+  padding: var(--s-5) var(--s-6);
+  border-radius: var(--r-md);
+  background: var(--tint);
+}
+.pricing-compare p { margin: 0; }
+.pricing-compare strong { font-size: var(--t-20); }
+.pricing-benefit { display: grid; grid-template-columns: 28px 1fr; gap: var(--s-3); }
+.pricing-benefit h3 { font-size: var(--t-20); }
+.pricing-benefit p { color: var(--muted); margin-block-start: var(--s-2); }
+.pricing-faq-grid { display: grid; grid-template-columns: 1fr 1.5fr; gap: var(--s-6); }
+.pricing-question { border-block-end: 1px solid var(--edge); }
+.pricing-question button {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--s-4);
+  padding: var(--s-4) 0;
+  border: none;
+  background: transparent;
+  text-align: start;
+  font-size: var(--t-20);
+}
+.pricing-question button:is(:hover, :focus-visible, [aria-expanded="true"]) { color: var(--acc); }
+.pricing-question svg {
+  flex: none;
+  color: var(--acc);
+  transition: transform var(--quick) var(--ease);
+}
+.pricing-question [aria-expanded="true"] svg { transform: rotate(180deg); }
+.pricing-question p { max-width: 64ch; padding-block-end: var(--s-5); }
+@media (prefers-reduced-motion: no-preference) {
+  .pricing-question button:hover svg { scale: 1.12; }
+  .pricing-question button:active svg { scale: 0.9; }
+}
+@media (max-width: 54rem) {
+  .pricing-grid, .pricing-faq-grid { grid-template-columns: minmax(0, 1fr); gap: var(--s-4); }
+  .pricing-compare { flex-direction: column; align-items: start; gap: var(--s-4); padding: var(--s-5); }
+}
